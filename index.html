@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DENTIO | Премиальная стоматология</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="container nav-inner">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+                <span>DENTIO</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">Услуги</a></li>
+                <li><a href="#doctors">Врачи</a></li>
+                <li><a href="#contact">Запись</a></li>
+                <li><a href="admin.html" class="admin-link">Админ</a></li>
+            </ul>
+            <a href="tel:+79998887766" class="phone-btn">+7 (999) 888-77-66</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="badge">Стоматология №1 в Москве</div>
+                    <h1>Улыбка вашей мечты с заботой о <span>здоровье</span></h1>
+                    <p>Мы используем передовое оборудование и современные методики, чтобы ваше лечение было комфортным и безболезненным.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Записаться на прием</a>
+                        <a href="#services" class="btn btn-outline">Наши услуги</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=800" alt="Dentistry">
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Наши услуги</h2>
+                    <p>Профессиональный подход к каждому пациенту</p>
+                </div>
+                <div class="services-grid" id="services-grid">
+                    <!-- Заполняется из app.js -->
+                </div>
+            </div>
+        </section>
+
+        <section id="doctors" class="doctors">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Наши специалисты</h2>
+                    <p>Команда профессионалов с многолетним опытом</p>
+                </div>
+                <div class="doctors-grid">
+                    <div class="doctor-card">
+                        <div class="doc-img">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?q=80&w=400" alt="Др. Александр Морозов">
+                        </div>
+                        <div class="doc-info">
+                            <h3>Др. Александр Морозов</h3>
+                            <p class="spec">Главный врач, хирург-имплантолог</p>
+                            <span class="exp">Стаж: 15 лет</span>
+                        </div>
+                    </div>
+                    <div class="doctor-card">
+                        <div class="doc-img">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=400" alt="Др. Елена Соколова">
+                        </div>
+                        <div class="doc-info">
+                            <h3>Др. Елена Соколова</h3>
+                            <p class="spec">Стоматолог-терапевт</p>
+                            <span class="exp">Стаж: 10 лет</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="contact-card">
+                    <div class="contact-info">
+                        <h2>Бесплатная консультация</h2>
+                        <p>Оставьте ваши контакты, и мы перезвоним вам в течение 15 минут.</p>
+                        <ul class="perks">
+                            <li>Гарантия на работы от 2 лет</li>
+                            <li>Современное оборудование</li>
+                            <li>Врачи высшей категории</li>
+                        </ul>
+                    </div>
+                    <form id="booking-form" class="booking-form">
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" id="phone" placeholder="Ваш телефон" required>
+                        </div>
+                        <div class="input-group">
+                            <select id="service-select">
+                                <option value="Консультация">Тип услуги (по умолчанию)</option>
+                                <option value="Лечение">Лечение кариеса</option>
+                                <option value="Чистка">Проф. гигиена</option>
+                                <option value="Имплантация">Имплантация</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-logo">DENTIO</div>
+            <p>&copy; 2026 DENTIO Dentistry. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
